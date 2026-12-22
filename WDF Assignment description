@@ -1,0 +1,27 @@
+# Web Development & TypeScript — Unit 1 Assignment
+
+**Student:** Syed Mahadhom Irfan U  
+**Repository:** Web-TS-Unit1-Assignment
+
+## 1. Array Modifier (HTML, CSS & JavaScript)
+- **Files:** `index.html`, `style.css`
+- **Logic:** Accepts comma-separated integers and uses an arrow function with `map()` to multiply even numbers by `2` and odd numbers by `3`, then displays both the original and modified arrays.
+- **Sample Input:** `1, 2, 3, 4, 5`
+- **Sample Output:**
+  - Original array: `1, 2, 3, 4, 5`
+  - Modified array: `3, 4, 9, 8, 15`
+
+## 2. Roman Numeral Converter (TypeScript)
+- **File:** `romanConverter.ts`
+- **Logic:** Implements a `Converter` interface in a `RomanConverter` class using `private readonly` value/symbol arrays (including subtractive forms), validates integers in `1..3999`, and converts them from highest to lowest value.
+- **Commands:**
+  ```bash
+  tsc romanConverter.ts --target ES2020 --module commonjs
+  node romanConverter.js
+
+
+  sample ouput
+  MMMDCCXLIX
+LVIII
+MCMXCIV
+Invalid input
