@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modify Array</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Array Modifier</h1>
+    <label for="numsInput">Enter comma-separated integers:</label>
+    <input id="numsInput" type="text" placeholder="1, 2, 3, 4, 5" />
+    <button id="processBtn" type="button">Modify Array</button>
+
+    <p>Original array: <span id="originalOut"></span></p>
+    <p>Modified array: <span id="modifiedOut"></span></p>
+  </main>
+
+  <script>
+    const modifyArray = (nums) =>
+      nums.map((n) => (n % 2 === 0 ? n * 2 : n * 3));
+
+    document.getElementById("processBtn").addEventListener("click", () => {
+      const raw = document.getElementById("numsInput").value;
+      const original = raw
+        .split(",")
+        .map((s) => s.trim())
+        .filter((s) => s.length > 0)
+        .map(Number);
+
+      const modified = modifyArray(original);
+
+      document.getElementById("originalOut").textContent = original.join(", ");
+      document.getElementById("modifiedOut").textContent = modified.join(", ");
+    });
+  </script>
+</body>
+</html>
